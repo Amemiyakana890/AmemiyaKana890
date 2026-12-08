@@ -1,74 +1,52 @@
-## Hi there 👋
+## こんにちは、Kanaです 👋
+
+Web開発やIoT・電子工作を学びながら、学校課題やイベントで使うアプリ・Webサイトを制作しています。アイデアを形にして、実際に使えるところまで作ることを楽しんでいます。
+
+## 🛠️ 技術・ツール
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=F4A6B7&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Kana+%F0%9F%91%8B;IT+Student+%F0%9F%92%BB;Web+%C3%97+IoT+%C3%97+Embedded;Always+Building+Something+%F0%9F%94%A7" alt="Typing SVG" />
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,sqlite,arduino,git,github,vscode,figma" alt="HTML, CSS, JavaScript, Node.js, SQLite, Arduino, Git, GitHub, VS Code, Figma" />
 
 </div>
 
-## 👋 About Me
+## ✨ 最近の制作物
 
-Web開発やIoT・電子工作などを学んでいます。
+### [Moments of ニイガタ](https://github.com/Amemiyakana890/MomentsofNiigata)
+新潟の自然や文化を紹介するミニサイト。Linuxの課題として制作し、Gitのブランチ運用やコンフリクト解消も実践しました。
 
-Webだけで完結するものから、センサーやマイコンを使ったものまで、
-「思いついたものを実際に動かしてみる」ことを楽しんでいます。
+`HTML` `CSS` `JavaScript` · [サイトを見る](https://amemiyakana890.github.io/MomentsofNiigata/)
 
-## 🛠️ Tech Stack
+### [LED Dot Canvas](https://github.com/Amemiyakana890/LED-Dot-Canvas)
+スマートフォンから投稿したドット絵を、ESP32でLEDマトリクスに表示する学園祭向けシステムです。投稿画面・管理画面・データ保存・デバイス連携に取り組みました。
 
-<div align="center">
+`JavaScript` `Node.js` `Express` `SQLite` `ESP32`
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css,flutter,nodejs,sqlite,arduino,git,github,vscode,figma" />
-
-</div>
-
-## ✨ Featured Projects
-
-### 🌱 Plant Environment Monitoring
-
-植物の環境をセンサーで見守るIoTシステム。
-
-`Flutter` `ESP32` `Node.js` `SQLite`
-
-### 🎯 gakusai-kuji
-
-学園祭向けのオフライン抽選Webアプリ。
-
-抽選演出に加えて、抽選データの記録・CSV出力・集計機能も制作。
+### [gakusai-kuji](https://github.com/Amemiyakana890/kujibiki-app)
+学園祭向けのオフライン抽選Webアプリ。スクラッチとガチャの演出、在庫管理、抽選履歴の集計・CSV出力などを実装しました。
 
 `HTML` `CSS` `JavaScript`
 
-### 🤖 Stack-chan
+### [推し活ノート](https://github.com/Amemiyakana890/oshikatsu-note)
+推し活の記録・日記・カレンダーなどをまとめるアプリのUI/UXプロトタイプです。HTML・CSS・JavaScriptで画面を実装しています。
 
-M5Stackを使ったデスクトップロボット。
+`HTML` `CSS` `JavaScript` `localStorage`
 
-RVCによる音声変換などを利用して、自分だけの声で喋らせる実験をしています。
+## 📚 学んでいること
 
-今後はAI搭載でセンサー検知や声を読み取ってお喋りするようにしたいです。
+- Webアプリケーションの設計・実装
+- JavaScript / Node.js を使った開発
+- IoT・組み込み開発（ESP32、Arduino）
+- Gitを使ったチーム・ブランチ開発
 
-`ESP32` `M5Stack` `RVC` `VOICEVOX`
+## 📌 リポジトリについて
 
-## 📜 Repository Policy
-
-各リポジトリのライセンス・利用方針は、リポジトリごとに異なります。
-
-- 🌱 **Plant Environment Monitoring**  
-  学習・制作実績の公開を目的とした作品です。
-ソースコードや設計資料の学習・参考利用は歓迎していますが、作品の無断転載・複製・再配布・自作としての利用はご遠慮ください。
-
-- 📦 **Other Projects**  
-  MIT License など、各リポジトリに記載されたライセンスに従ってご利用ください。  
-  もし作品を参考・利用していただけた場合は、作者まで一言いただけるとうれしいです。
-
-## 📚 Currently Learning
-
-- Web / アプリケーション開発
-- IoT・組み込み開発
-- ESP32 / M5Stack
+各プロジェクトの利用条件は、それぞれのリポジトリに記載したライセンスや利用方針をご確認ください。
 
 ---
 
 <div align="center">
 
-Thanks for stopping by! 👋
+見てくださってありがとうございます！ 👋
 
 </div>
